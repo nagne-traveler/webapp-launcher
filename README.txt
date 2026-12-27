@@ -1,9 +1,17 @@
-세계의 웹앱 보관함
+세계의 웹앱 보관함 — PWA 설치 업데이트
 
-- HTTPS 호스팅(GitHub Pages 등)에 폴더 안 파일 전체를 올린 뒤 Android Chrome에서 접속해 설치하세요.
-- 단일 HTML 파일을 선택해 업로드하면 IndexedDB에 저장되고 실행 버튼으로 새 탭에서 실행됩니다.
-- CSS/JS가 외부 파일에 분리된 HTML은 상대 파일을 함께 가져오지 않으면 완전하게 실행되지 않을 수 있습니다.
-- ZIP 파일은 직접 업로드할 수 없습니다. ZIP을 압축 해제하고 index.html을 선택하세요.
-- 업로드한 HTML은 Blob URL로 실행됩니다. 해당 HTML의 자체 파일 다운로드, 서비스 워커, 상대 경로 기반 파일 로딩 등은 원래 웹호스팅 환경과 다르게 동작할 수 있습니다.
-- 링크 목록과 HTML 파일은 현재 브라우저/기기에 저장됩니다. 자동 동기화는 되지 않습니다.
-- content:// URI는 Android 앱/권한에 따라 열리지 않을 수 있습니다.
+GitHub 저장소의 기존 파일을 아래 구조대로 덮어써 주세요.
+index.html
+manifest.webmanifest
+sw.js
+icons/icon-192.png
+icons/icon-512.png
+
+Android 설치 방법
+1. GitHub Pages 배포가 완료될 때까지 기다립니다.
+2. Google Chrome에서 GitHub Pages 주소를 엽니다.
+3. 페이지 안의 '앱 설치' 버튼이 활성화되면 누르고 설치를 선택합니다.
+4. 버튼이 활성화되지 않으면 Chrome 오른쪽 위 ⋮ 메뉴에서 '앱 설치'를 선택합니다.
+5. 설치 후 앱 목록에서 '웹앱 보관함'을 찾습니다.
+
+주의: PWA 설치는 APK 설치가 아닙니다. 삼성 인터넷에서 설치가 불가능하면 Google Chrome에서 시도하세요. '바로가기 추가'는 앱 설치와 다릅니다.
